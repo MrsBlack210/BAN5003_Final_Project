@@ -125,7 +125,6 @@ With `--csv`, the script skips the database. It reads the extract and checks it 
 
 **Where the outputs go:** the residual plot is saved to `outputs/Fp_residuals.png`. Everything else prints to the terminal.
 
-[Team: remove this note once Steps 5–9 are in. Until then, the script stops at Step 10 with a `KeyError`, because Step 10 uses the `weight_kg` and `volume_l` columns that Step 5 creates.]
 
 ---
 
@@ -157,13 +156,12 @@ With `--csv`, the script skips the database. It reads the extract and checks it 
 
 - The data window is now stated exactly: **Oct 3, 2016 to Aug 29, 2018**.
 - The data quality counts are now exact and come from the SQL itself: 96,478 delivered, 9,635 multi-item removed, 18 with bad measurements removed, 86,825 kept, with 300 R$0 freight orders and 2,645 orders with freight above the item price.
-- [Any other changes the team made since the proposal]
-
+  
 ---
 
 ## 5. AI use
 
-**Tool:** Claude Code (the VS Code extension), using the model **Claude Opus 5.5**. [Add any other tools the team used, such as ChatGPT or Copilot, with the model or plan.]
+**Tool:** Claude Code (the VS Code extension), using the model **Claude Opus 5.5**. 
 
 **What each person used it for:**
 
@@ -173,11 +171,9 @@ With `--csv`, the script skips the database. It reads the extract and checks it 
 | Mikayla Esqueda  | Reviewing code, understanding assignment requirements, GitHub guidance, and drafting and proofreading the business recommendation.                                                                                      | Personal revisions to the business recommendation and explanations of the analytical findings.|
 | Colton Russell           | Helped recommend fixes, and SQL syntax errors                                                         | Base SQL and python code.                                                     |
 | Faustino Esqueda           | Python troubleshooting, debugging code, fixing format and typos                                                         | Contributing to step 5 and 6, evaulating findings, base code.                                                     |
-|  Natasha Black          | VS Code and Python trouble shooting, GitHub tutoring]                                        | Python Script, SQL queries |                                                 |
+|  Natasha Black          | VS Code and Python trouble shooting, GitHub tutoring                                       | Python Script, SQL queries |                                                 |
 
-**How we checked the AI's work:** every number in this README comes from running the script and was compared with the expected output. The AI's changes were reviewed before committing. [Edit this to match what the team actually did.]
+**How we checked the AI's work:** every number in this README comes from running the script and was compared with the expected output. The AI's changes were reviewed before committing. 
 
 **Saved prompts and responses:** see `ai/prompts/`.
 
-- `ai/prompts/2026-11-24_claude_code_session.md`: the full Claude Code session (every prompt and Claude's written reply).
-- [Add each teammate's saved prompt and response files here.]
